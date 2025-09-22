@@ -1,0 +1,74 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="1469F319-1847-60CC-ABEE-07C8232C73E6" name="DIAGNOSTICO">
+<createdBy>camil</createdBy>
+<createdTime>2025-09-21 23:03:48 UTC</createdTime>
+<ownerDesignName>actividadSemana6</ownerDesignName>
+<engineerTo>
+<item key="2AE5317C-7C45-A68B-0711-62DB5ED51ABD" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="cod_diag" id="3E37DA44-E0EE-4259-7CEF-033E2F5AB82D">
+<createdBy>camil</createdBy>
+<createdTime>2025-09-21 23:05:05 UTC</createdTime>
+<ownerDesignName>actividadSemana6</ownerDesignName>
+<engineerTo>
+<item key="2AE5317C-7C45-A68B-0711-62DB5ED51ABD" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>3</dataTypePrecision>
+<ownDataTypeParameters>,3,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="nom_diag" id="BC42F36E-86E7-709A-B91C-FAF05B117C73">
+<createdBy>camil</createdBy>
+<createdTime>2025-09-21 23:05:44 UTC</createdTime>
+<ownerDesignName>actividadSemana6</ownerDesignName>
+<engineerTo>
+<item key="2AE5317C-7C45-A68B-0711-62DB5ED51ABD" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>25</dataTypeSize>
+<ownDataTypeParameters>25,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="cod_rec" id="F493FE07-9F94-38BE-64A7-CFA4475FED01">
+<createdBy>camil</createdBy>
+<createdTime>2025-09-22 02:38:02 UTC</createdTime>
+<generatorID>1FF18A96-2039-B17A-8778-F26175892640</generatorID>
+<ownerDesignName>actividadSemana6</ownerDesignName>
+<engineerTo>
+<item key="2AE5317C-7C45-A68B-0711-62DB5ED51ABD" value="true"/>
+</engineerTo>
+<referedAttribute>842EC787-4721-5AAE-75A9-0576DE97FD6D</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,7,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="5422807A-569C-3651-59F3-98E6BF780DF9" name="DIAGOSTICO PK">
+<createdBy>camil</createdBy>
+<createdTime>2025-09-21 23:05:40 UTC</createdTime>
+<ownerDesignName>actividadSemana6</ownerDesignName>
+<engineerTo>
+<item key="2AE5317C-7C45-A68B-0711-62DB5ED51ABD" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>3E37DA44-E0EE-4259-7CEF-033E2F5AB82D</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

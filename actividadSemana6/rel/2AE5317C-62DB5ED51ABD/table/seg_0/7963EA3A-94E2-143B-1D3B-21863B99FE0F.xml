@@ -1,0 +1,77 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="7963EA3A-94E2-143B-1D3B-21863B99FE0F" name="COMUNA">
+<createdBy>camil</createdBy>
+<createdTime>2025-09-22 16:09:14 UTC</createdTime>
+<generatorID>89314810-87F8-0809-87BB-2B2E62D60CC1</generatorID>
+<ownerDesignName>actividadSemana6</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_com" id="9A53F177-141A-7183-9C8F-F9B502DCC107">
+<createdBy>camil</createdBy>
+<createdTime>2025-09-22 16:09:14 UTC</createdTime>
+<generatorID>30241B6C-4089-55ED-EF34-C38E632E1A08</generatorID>
+<ownerDesignName>actividadSemana6</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="nom_com" id="0723993A-EB78-0375-6F1B-60809EC02822">
+<createdBy>camil</createdBy>
+<createdTime>2025-09-22 16:09:14 UTC</createdTime>
+<generatorID>658CEFD0-0EEA-868D-E37F-B5985A35E913</generatorID>
+<ownerDesignName>actividadSemana6</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="id_region" id="18FB8B89-62D3-76A7-0596-A9B10A99E956">
+<createdBy>camil</createdBy>
+<createdTime>2025-09-22 16:09:14 UTC</createdTime>
+<generatorID>C10014FA-F93F-CE0C-F37D-C11D98C8BF47</generatorID>
+<ownerDesignName>actividadSemana6</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>15</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="4FB58CAC-151C-C6FB-060A-144199BB7043" referredColumn="59AA6A35-6F22-5207-2C44-16DDA2DFBA87"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="55343419-A111-1460-E5B1-C88630FF7334" name="COM_PK">
+<createdBy>camil</createdBy>
+<createdTime>2025-09-22 16:09:14 UTC</createdTime>
+<generatorID>7D0850E5-CE74-798F-3418-1735948AF807</generatorID>
+<ownerDesignName>actividadSemana6</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="9A53F177-141A-7183-9C8F-F9B502DCC107"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="5BC34EB6-D273-BFA3-BD79-F35A3DC734E8" name="COM_REGION_FK">
+<createdBy>camil</createdBy>
+<createdTime>2025-09-22 16:09:14 UTC</createdTime>
+<generatorID>8AC16944-7255-3336-BA2B-02D91509FB3E</generatorID>
+<ownerDesignName>actividadSemana6</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="18FB8B89-62D3-76A7-0596-A9B10A99E956"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

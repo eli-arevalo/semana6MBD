@@ -1,0 +1,98 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="CD8ACFDF-B81B-8242-5F54-6F7D45D5632F" name="DIGITADOR">
+<createdBy>camil</createdBy>
+<createdTime>2025-09-22 16:09:14 UTC</createdTime>
+<generatorID>176955A2-1620-8C6B-FDB9-72837A82E38F</generatorID>
+<ownerDesignName>actividadSemana6</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_digi" id="FB4BB9C8-2A42-C258-062D-70C22081ED87">
+<createdBy>camil</createdBy>
+<createdTime>2025-09-22 16:09:14 UTC</createdTime>
+<generatorID>17BD09ED-3C23-179C-6822-76C4A0014DA2</generatorID>
+<ownerDesignName>actividadSemana6</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>15</dataTypeSize>
+<ownDataTypeParameters>15,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="rut_digi" id="D0E9D4BC-4FAB-0224-1A97-513FD494B5AF">
+<createdBy>camil</createdBy>
+<createdTime>2025-09-22 16:09:14 UTC</createdTime>
+<generatorID>27DAE443-6C29-3644-270F-7A1D9E6DE6F0</generatorID>
+<ownerDesignName>actividadSemana6</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>8</dataTypePrecision>
+<ownDataTypeParameters>,8,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="dv_digi" id="F25F0E29-E33E-855E-E228-DBDB895D58BA">
+<createdBy>camil</createdBy>
+<createdTime>2025-09-22 16:09:14 UTC</createdTime>
+<generatorID>01185027-14CD-2AAA-BE40-85974C3AC703</generatorID>
+<ownerDesignName>actividadSemana6</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>1</dataTypeSize>
+<ownDataTypeParameters>1,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="nom_digi" id="D7E2B0E4-64EC-5787-B349-3B1BBBD61355">
+<createdBy>camil</createdBy>
+<createdTime>2025-09-22 16:09:14 UTC</createdTime>
+<generatorID>3F1C5C00-91C8-A584-1B1A-F828E227DB01</generatorID>
+<ownerDesignName>actividadSemana6</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>25</dataTypeSize>
+<ownDataTypeParameters>25,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="ap_p_digi" id="229E7990-914F-F115-B480-C8BF6C4A065B">
+<createdBy>camil</createdBy>
+<createdTime>2025-09-22 16:09:14 UTC</createdTime>
+<generatorID>659B6DC8-3C06-809F-66E5-D5B10C74ACF3</generatorID>
+<ownerDesignName>actividadSemana6</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>25</dataTypeSize>
+<ownDataTypeParameters>25,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="ap_m_digi" id="CEDD2BE9-0968-3D10-85ED-811D645F6F52">
+<createdBy>camil</createdBy>
+<createdTime>2025-09-22 16:09:14 UTC</createdTime>
+<generatorID>B361DBEC-4B6B-8ADB-CED3-B3B80443B9E6</generatorID>
+<ownerDesignName>actividadSemana6</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>25</dataTypeSize>
+<ownDataTypeParameters>25,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="4DDB561F-1D6D-7337-332D-A4889EED0B7A" name="DIGITADOR_PK">
+<createdBy>camil</createdBy>
+<createdTime>2025-09-22 16:09:14 UTC</createdTime>
+<generatorID>D449F77B-3B95-191A-E9B1-396043CF44FE</generatorID>
+<ownerDesignName>actividadSemana6</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="FB4BB9C8-2A42-C258-062D-70C22081ED87"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

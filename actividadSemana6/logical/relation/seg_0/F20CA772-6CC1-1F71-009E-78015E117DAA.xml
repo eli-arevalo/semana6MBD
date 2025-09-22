@@ -1,0 +1,21 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="especialidad-medico" directorySegmentName="seg_0" id="F20CA772-6CC1-1F71-009E-78015E117DAA">
+<createdBy>camil</createdBy>
+<createdTime>2025-09-22 01:43:15 UTC</createdTime>
+<ownerDesignName>actividadSemana6</ownerDesignName>
+<engineerTo>
+<item key="2AE5317C-7C45-A68B-0711-62DB5ED51ABD" value="true"/>
+</engineerTo>
+<sourcePk>E30F2215-EB9A-8142-32AA-C93F17D0AFF9</sourcePk>
+<identifying>false</identifying>
+<nameOnSource>trabajan</nameOnSource>
+<nameOnTarget>ejerce</nameOnTarget>
+<optionalSource>false</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>8F86B604-FF0B-89ED-B22C-EA50C0C20707</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>0A7B006F-8676-A05C-EC66-A8FC13E83DC5</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

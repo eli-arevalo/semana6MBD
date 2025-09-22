@@ -1,0 +1,21 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="receta-pago" directorySegmentName="seg_0" id="A0A3C1DD-42BA-D7E2-CFE0-8B9DCA81E444">
+<createdBy>camil</createdBy>
+<createdTime>2025-09-22 01:58:32 UTC</createdTime>
+<ownerDesignName>actividadSemana6</ownerDesignName>
+<engineerTo>
+<item key="2AE5317C-7C45-A68B-0711-62DB5ED51ABD" value="true"/>
+</engineerTo>
+<sourcePk>402232BA-C36D-A431-550E-542BCE059481</sourcePk>
+<identifying>false</identifying>
+<nameOnSource>tener</nameOnSource>
+<nameOnTarget>pertenece</nameOnTarget>
+<optionalSource>false</optionalSource>
+<optionalTarget>true</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>2D273588-B82B-042B-BB93-2E9F3465546B</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>035B284A-049B-C45F-F823-460FC42D9ECC</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

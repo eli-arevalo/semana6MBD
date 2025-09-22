@@ -1,0 +1,77 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="8C6DD41B-3FB3-BE51-7925-0415A05992F4" name="METODO_PAGO">
+<createdBy>camil</createdBy>
+<createdTime>2025-09-22 16:09:14 UTC</createdTime>
+<generatorID>57DED386-0683-27AE-8B28-143CC0E506C9</generatorID>
+<ownerDesignName>actividadSemana6</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_met_pago" id="DDA723DB-1D52-B15E-677C-BE4C5CDACC43">
+<createdBy>camil</createdBy>
+<createdTime>2025-09-22 16:09:14 UTC</createdTime>
+<generatorID>453A075E-3C21-086D-2750-2AF4C251E87C</generatorID>
+<ownerDesignName>actividadSemana6</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>15</dataTypeSize>
+<ownDataTypeParameters>15,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="nom_met_pago" id="8CE935CC-33A7-22FA-7D74-3AE450E4F723">
+<createdBy>camil</createdBy>
+<createdTime>2025-09-22 16:09:14 UTC</createdTime>
+<generatorID>02DCDC6A-1AB1-BFD9-848C-BF272C1634A0</generatorID>
+<ownerDesignName>actividadSemana6</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30</dataTypeSize>
+<ownDataTypeParameters>30,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="cod_banco" id="50A71E44-4D6E-9751-EF23-B9C65AC04710">
+<createdBy>camil</createdBy>
+<createdTime>2025-09-22 16:09:14 UTC</createdTime>
+<generatorID>4A68B2F1-3B7C-2A48-A4EA-19E87C722A7A</generatorID>
+<ownerDesignName>actividadSemana6</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>2</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="6B40B591-D530-E812-604F-DD99B7144EF4" referredColumn="77193D20-E7C5-B490-FFC8-0B01BFFC89B4"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="D1C79248-3AF0-ACBF-C95D-1C4C1138BC5B" name="METODO_PAGO_PK">
+<createdBy>camil</createdBy>
+<createdTime>2025-09-22 16:09:14 UTC</createdTime>
+<generatorID>96853B78-DE5B-1AF5-596B-E258D9DBDD5A</generatorID>
+<ownerDesignName>actividadSemana6</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="DDA723DB-1D52-B15E-677C-BE4C5CDACC43"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="C555C7EB-2687-E251-E623-6C9F551F2270" name="METODO_PAGO_BANCO_FK">
+<createdBy>camil</createdBy>
+<createdTime>2025-09-22 16:09:14 UTC</createdTime>
+<generatorID>C8B5929E-F675-C146-632A-9DA1575D1EFE</generatorID>
+<ownerDesignName>actividadSemana6</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="50A71E44-4D6E-9751-EF23-B9C65AC04710"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

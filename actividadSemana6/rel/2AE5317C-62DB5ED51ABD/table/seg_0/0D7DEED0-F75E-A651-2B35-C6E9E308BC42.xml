@@ -1,0 +1,50 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="0D7DEED0-F75E-A651-2B35-C6E9E308BC42" name="REGION">
+<createdBy>camil</createdBy>
+<createdTime>2025-09-22 16:09:14 UTC</createdTime>
+<generatorID>433829C5-6F65-CA53-5440-CBD9C5C7CA7B</generatorID>
+<ownerDesignName>actividadSemana6</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_region" id="59AA6A35-6F22-5207-2C44-16DDA2DFBA87">
+<createdBy>camil</createdBy>
+<createdTime>2025-09-22 16:09:14 UTC</createdTime>
+<generatorID>1795CB81-E878-B9C8-149A-87A5A3A61833</generatorID>
+<ownerDesignName>actividadSemana6</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>15</dataTypeSize>
+<ownDataTypeParameters>15,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="nom_region" id="1739E0F4-3E1A-7B99-0380-7B01B7E93036">
+<createdBy>camil</createdBy>
+<createdTime>2025-09-22 16:09:14 UTC</createdTime>
+<generatorID>CA2EB1FF-2FC7-1634-BF49-12580FD221D4</generatorID>
+<ownerDesignName>actividadSemana6</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="4841F87A-443C-0D0D-E725-B2111BD72D80" name="REGION_PK">
+<createdBy>camil</createdBy>
+<createdTime>2025-09-22 16:09:14 UTC</createdTime>
+<generatorID>30245850-A391-11F6-7D29-7C4942D2C4A3</generatorID>
+<ownerDesignName>actividadSemana6</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="59AA6A35-6F22-5207-2C44-16DDA2DFBA87"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

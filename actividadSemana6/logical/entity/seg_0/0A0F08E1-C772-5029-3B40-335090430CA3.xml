@@ -1,0 +1,59 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="0A0F08E1-C772-5029-3B40-335090430CA3" name="TIPO_RECETA">
+<createdBy>camil</createdBy>
+<createdTime>2025-09-21 22:28:46 UTC</createdTime>
+<ownerDesignName>actividadSemana6</ownerDesignName>
+<engineerTo>
+<item key="2AE5317C-7C45-A68B-0711-62DB5ED51ABD" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id_tipo_rec" id="FC98D81E-0D55-4968-F0F1-2C6A6A97E0DC">
+<createdBy>camil</createdBy>
+<createdTime>2025-09-21 22:28:55 UTC</createdTime>
+<ownerDesignName>actividadSemana6</ownerDesignName>
+<engineerTo>
+<item key="2AE5317C-7C45-A68B-0711-62DB5ED51ABD" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>15</dataTypeSize>
+<ownDataTypeParameters>15,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="nom_tipo_rec" id="77966981-1835-D6B1-0980-D5647ACB8AB1">
+<createdBy>camil</createdBy>
+<createdTime>2025-09-21 22:29:11 UTC</createdTime>
+<ownerDesignName>actividadSemana6</ownerDesignName>
+<engineerTo>
+<item key="2AE5317C-7C45-A68B-0711-62DB5ED51ABD" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="870BE275-4A9D-E385-C0E7-5DE71DB5B16A" name="TIPO_RECETA PK">
+<createdBy>camil</createdBy>
+<createdTime>2025-09-21 22:29:09 UTC</createdTime>
+<ownerDesignName>actividadSemana6</ownerDesignName>
+<engineerTo>
+<item key="2AE5317C-7C45-A68B-0711-62DB5ED51ABD" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>FC98D81E-0D55-4968-F0F1-2C6A6A97E0DC</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

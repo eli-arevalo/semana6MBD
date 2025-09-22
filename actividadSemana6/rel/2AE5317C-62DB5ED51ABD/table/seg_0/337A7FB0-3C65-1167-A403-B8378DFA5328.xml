@@ -1,0 +1,88 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="337A7FB0-3C65-1167-A403-B8378DFA5328" name="DIAGNOSTICO">
+<createdBy>camil</createdBy>
+<createdTime>2025-09-22 16:09:14 UTC</createdTime>
+<generatorID>1469F319-1847-60CC-ABEE-07C8232C73E6</generatorID>
+<ownerDesignName>actividadSemana6</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="cod_diag" id="DF65335D-237E-D3F9-9D44-516E1710C0E7">
+<createdBy>camil</createdBy>
+<createdTime>2025-09-22 16:09:14 UTC</createdTime>
+<generatorID>3E37DA44-E0EE-4259-7CEF-033E2F5AB82D</generatorID>
+<ownerDesignName>actividadSemana6</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>3</dataTypePrecision>
+<ownDataTypeParameters>,3,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="nom_diag" id="3347D1A2-398B-7133-A8DE-BFC54CA79762">
+<createdBy>camil</createdBy>
+<createdTime>2025-09-22 16:09:14 UTC</createdTime>
+<generatorID>BC42F36E-86E7-709A-B91C-FAF05B117C73</generatorID>
+<ownerDesignName>actividadSemana6</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>25</dataTypeSize>
+<ownDataTypeParameters>25,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="cod_rec" id="405389F5-615E-8BA7-C292-7C5EC704E7CE">
+<createdBy>camil</createdBy>
+<createdTime>2025-09-22 16:09:14 UTC</createdTime>
+<generatorID>F493FE07-9F94-38BE-64A7-CFA4475FED01</generatorID>
+<ownerDesignName>actividadSemana6</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="D3AFB41C-036C-0047-D9BD-835CECEF12ED" referredColumn="03C0EAA4-08EE-CE0D-6C82-1991DA098336"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="A1B3950C-A9DC-CAA9-6374-03C7F9623180" name="DIAG_PK">
+<createdBy>camil</createdBy>
+<createdTime>2025-09-22 16:09:14 UTC</createdTime>
+<generatorID>5422807A-569C-3651-59F3-98E6BF780DF9</generatorID>
+<ownerDesignName>actividadSemana6</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="DF65335D-237E-D3F9-9D44-516E1710C0E7"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="F4E6BD40-36AA-FA8D-81B8-78A6B63C4B08" name="DIAGNOSTICO__IDX">
+<createdBy>camil</createdBy>
+<createdTime>2025-09-22 16:09:14 UTC</createdTime>
+<ownerDesignName>actividadSemana6</ownerDesignName>
+<indexState>Unique Plain Index</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<relationGeneratorID>1FF18A96-2039-B17A-8778-F26175892640</relationGeneratorID>
+<indexColumnUsage>
+<colUsage columnID="405389F5-615E-8BA7-C292-7C5EC704E7CE"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="220BD9B0-5456-4920-DB30-830076DB778D" name="DIAG_RECETA_FK">
+<createdBy>camil</createdBy>
+<createdTime>2025-09-22 16:09:14 UTC</createdTime>
+<generatorID>1FF18A96-2039-B17A-8778-F26175892640</generatorID>
+<ownerDesignName>actividadSemana6</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="405389F5-615E-8BA7-C292-7C5EC704E7CE"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

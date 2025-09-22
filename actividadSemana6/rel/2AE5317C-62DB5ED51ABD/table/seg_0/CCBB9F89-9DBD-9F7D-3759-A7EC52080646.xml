@@ -1,0 +1,221 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="CCBB9F89-9DBD-9F7D-3759-A7EC52080646" name="RECETA">
+<createdBy>camil</createdBy>
+<createdTime>2025-09-22 16:09:14 UTC</createdTime>
+<generatorID>2D273588-B82B-042B-BB93-2E9F3465546B</generatorID>
+<ownerDesignName>actividadSemana6</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="cod_rec" id="03C0EAA4-08EE-CE0D-6C82-1991DA098336">
+<createdBy>camil</createdBy>
+<createdTime>2025-09-22 16:09:14 UTC</createdTime>
+<generatorID>842EC787-4721-5AAE-75A9-0576DE97FD6D</generatorID>
+<ownerDesignName>actividadSemana6</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,7,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="fecha_emi" id="0BFC7B2F-FA57-401C-98BB-BF885027493C">
+<createdBy>camil</createdBy>
+<createdTime>2025-09-22 16:09:14 UTC</createdTime>
+<generatorID>4317CC4D-0084-2D81-18E3-9B31BF7B9423</generatorID>
+<ownerDesignName>actividadSemana6</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="durac_tratam" id="0FEAD8D7-20DE-38BA-0AF1-3AC237B64969">
+<createdBy>camil</createdBy>
+<createdTime>2025-09-22 16:09:14 UTC</createdTime>
+<generatorID>CC1EF5DC-AE3E-2070-E968-C49E92018534</generatorID>
+<ownerDesignName>actividadSemana6</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20</dataTypeSize>
+<ownDataTypeParameters>20,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="obs" id="47E61E4D-B36B-82A7-A9FA-72B38133F81A">
+<createdBy>camil</createdBy>
+<createdTime>2025-09-22 16:09:14 UTC</createdTime>
+<generatorID>B3E4E667-FD22-0D24-A3FF-6542CC036401</generatorID>
+<ownerDesignName>actividadSemana6</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>500</dataTypeSize>
+<ownDataTypeParameters>500,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="id_med" id="4993E5B1-4899-2254-4372-AF6C6D3FA497">
+<createdBy>camil</createdBy>
+<createdTime>2025-09-22 16:09:14 UTC</createdTime>
+<generatorID>7C90F1E8-642F-35A2-48F8-D7CC8FBF148C</generatorID>
+<ownerDesignName>actividadSemana6</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>15</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="EAD128D6-BC71-A536-5672-40CBB2C1C370" referredColumn="E207A625-FEAF-2D42-E1A5-1D6F0C0AAD67"/>
+</associations>
+</Column>
+<Column name="id_tipo_rec" id="6ED7352A-E591-DB55-93B7-574500ABD9F5">
+<createdBy>camil</createdBy>
+<createdTime>2025-09-22 16:09:14 UTC</createdTime>
+<generatorID>68414449-6DEE-2584-692E-9C0674608B54</generatorID>
+<ownerDesignName>actividadSemana6</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>15</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="90936281-33ED-5D9A-C8B6-3623A045AF15" referredColumn="008CE39C-F80C-39F8-EE9C-DE72E2786242"/>
+</associations>
+</Column>
+<Column name="id_digi" id="ADC2D757-F836-1822-50AE-7D7B3C71A58B">
+<createdBy>camil</createdBy>
+<createdTime>2025-09-22 16:09:14 UTC</createdTime>
+<generatorID>6895A2DF-617D-4112-139D-094D44316195</generatorID>
+<ownerDesignName>actividadSemana6</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>15</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="7C055819-896E-9AA0-4C57-EC121FDAF89D" referredColumn="FB4BB9C8-2A42-C258-062D-70C22081ED87"/>
+</associations>
+</Column>
+<Column name="cod_diag" id="B3C90F9A-D06E-8E9D-6A09-9087E399E86D">
+<createdBy>camil</createdBy>
+<createdTime>2025-09-22 16:09:14 UTC</createdTime>
+<generatorID>C16A4B16-07D9-7537-5ECF-CA13B7CA28B5</generatorID>
+<ownerDesignName>actividadSemana6</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>3</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="745B281C-E229-E422-7947-A03A604F45B6" referredColumn="DF65335D-237E-D3F9-9D44-516E1710C0E7"/>
+</associations>
+</Column>
+<Column name="id_pac" id="07FF78A6-3657-C65D-AE26-1C9C3EF34E88">
+<createdBy>camil</createdBy>
+<createdTime>2025-09-22 16:09:14 UTC</createdTime>
+<generatorID>5B624C1E-65F1-5A34-0DFB-083825B3AFE2</generatorID>
+<ownerDesignName>actividadSemana6</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>15</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="C849D934-4DCE-1C15-E1F7-800500099664" referredColumn="2BC0549B-E956-F8C6-C6F5-F01637B3AFD6"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="AF039844-C244-2E20-A38C-1DE76862BAEE" name="RECETA_PK">
+<createdBy>camil</createdBy>
+<createdTime>2025-09-22 16:09:14 UTC</createdTime>
+<generatorID>402232BA-C36D-A431-550E-542BCE059481</generatorID>
+<ownerDesignName>actividadSemana6</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="03C0EAA4-08EE-CE0D-6C82-1991DA098336"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="6A4ADF50-BE12-849A-85BD-EA501BC5461B" name="RECETA__IDX">
+<createdBy>camil</createdBy>
+<createdTime>2025-09-22 16:09:14 UTC</createdTime>
+<ownerDesignName>actividadSemana6</ownerDesignName>
+<indexState>Unique Plain Index</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<relationGeneratorID>1FF18A96-2039-B17A-8778-F26175892640</relationGeneratorID>
+<indexColumnUsage>
+<colUsage columnID="B3C90F9A-D06E-8E9D-6A09-9087E399E86D"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="601A913D-7263-058A-4A45-22D8C3DCAAB5" name="RECETA_DIGI_FK">
+<createdBy>camil</createdBy>
+<createdTime>2025-09-22 16:09:14 UTC</createdTime>
+<generatorID>2FB19412-35FA-8CBD-7E44-F2666DF91416</generatorID>
+<ownerDesignName>actividadSemana6</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="ADC2D757-F836-1822-50AE-7D7B3C71A58B"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="93E0FF75-B7AA-95E4-E619-ABA9BA2FC2A7" name="RECETA_MEDICO_FK">
+<createdBy>camil</createdBy>
+<createdTime>2025-09-22 16:09:14 UTC</createdTime>
+<generatorID>A4E6FD10-B56F-7EAE-F9C5-ABAB7F0B75DD</generatorID>
+<ownerDesignName>actividadSemana6</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="4993E5B1-4899-2254-4372-AF6C6D3FA497"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="4F33FC3D-A28C-9F0A-3674-72E87697CD70" name="RECETA_PACIENTE_FK">
+<createdBy>camil</createdBy>
+<createdTime>2025-09-22 16:09:14 UTC</createdTime>
+<generatorID>725961D4-ABE4-F768-889E-E44B85889C7E</generatorID>
+<ownerDesignName>actividadSemana6</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="07FF78A6-3657-C65D-AE26-1C9C3EF34E88"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="F21AE94F-7C6B-C99D-699F-9AE6C4A13E2B" name="RECETA_DIAG_FK">
+<createdBy>camil</createdBy>
+<createdTime>2025-09-22 16:09:14 UTC</createdTime>
+<generatorID>1FF18A96-2039-B17A-8778-F26175892640</generatorID>
+<ownerDesignName>actividadSemana6</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="B3C90F9A-D06E-8E9D-6A09-9087E399E86D"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="5280F2AC-3A8A-2DB5-3FF6-A3D21653E3B6" name="RECETA_TIPO_REC_FK">
+<createdBy>camil</createdBy>
+<createdTime>2025-09-22 16:09:14 UTC</createdTime>
+<generatorID>58904E6C-E780-D96D-5B5D-20FA494FC9FD</generatorID>
+<ownerDesignName>actividadSemana6</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="6ED7352A-E591-DB55-93B7-574500ABD9F5"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

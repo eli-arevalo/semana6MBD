@@ -1,0 +1,21 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="paciente-direccion" directorySegmentName="seg_0" id="C003C3D6-7B6B-FC93-A2F0-2B129A6FE34B">
+<createdBy>camil</createdBy>
+<createdTime>2025-09-21 23:25:28 UTC</createdTime>
+<ownerDesignName>actividadSemana6</ownerDesignName>
+<engineerTo>
+<item key="2AE5317C-7C45-A68B-0711-62DB5ED51ABD" value="true"/>
+</engineerTo>
+<sourcePk>9BF02835-9D2F-A832-996B-A24F1B87B81A</sourcePk>
+<identifying>false</identifying>
+<nameOnSource>tiene</nameOnSource>
+<nameOnTarget>pertenece</nameOnTarget>
+<optionalSource>false</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>A89BFE4B-F653-3B07-8F75-8B608C4A9B63</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>98320B63-3170-B866-0EA9-B2AA44839C22</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

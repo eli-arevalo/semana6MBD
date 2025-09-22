@@ -1,0 +1,21 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="medico-receta" directorySegmentName="seg_0" id="A4E6FD10-B56F-7EAE-F9C5-ABAB7F0B75DD">
+<createdBy>camil</createdBy>
+<createdTime>2025-09-22 01:56:53 UTC</createdTime>
+<ownerDesignName>actividadSemana6</ownerDesignName>
+<engineerTo>
+<item key="2AE5317C-7C45-A68B-0711-62DB5ED51ABD" value="true"/>
+</engineerTo>
+<sourcePk>FDB1B585-A748-BEFF-219C-032734700F8F</sourcePk>
+<identifying>false</identifying>
+<nameOnSource>genera</nameOnSource>
+<nameOnTarget>creada</nameOnTarget>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>0A7B006F-8676-A05C-EC66-A8FC13E83DC5</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>2D273588-B82B-042B-BB93-2E9F3465546B</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

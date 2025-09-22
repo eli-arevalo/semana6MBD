@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="4FB58CAC-151C-C6FB-060A-144199BB7043" containerWithKeyObject="7963EA3A-94E2-143B-1D3B-21863B99FE0F" localFKIndex="5BC34EB6-D273-BFA3-BD79-F35A3DC734E8" name="COM_REGION_FK">
+<createdBy>camil</createdBy>
+<createdTime>2025-09-22 16:09:14 UTC</createdTime>
+<generatorID>8AC16944-7255-3336-BA2B-02D91509FB3E</generatorID>
+<ownerDesignName>actividadSemana6</ownerDesignName>
+<referredTableLongName>REGION</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>0D7DEED0-F75E-A651-2B35-C6E9E308BC42</referredTableID>
+<keyObject>4841F87A-443C-0D0D-E725-B2111BD72D80</keyObject>
+<referredKeyID>4841F87A-443C-0D0D-E725-B2111BD72D80</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>id_region</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

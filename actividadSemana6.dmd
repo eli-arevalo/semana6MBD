@@ -1,0 +1,8 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<OSDM_Design class="oracle.dbtools.crest.model.design.Design" name="actividadSemana6" id="E61060C9-61A1-DCDD-C167-FD39B03EDCFD" version="3.5">
+<createdBy>camil</createdBy>
+<createdTime>2025-09-21 21:03:29 UTC</createdTime>
+<ownerDesignName>actividadSemana6</ownerDesignName>
+<capitalNames>false</capitalNames>
+<designId>E61060C9-61A1-DCDD-C167-FD39B03EDCFD</designId>
+</OSDM_Design>

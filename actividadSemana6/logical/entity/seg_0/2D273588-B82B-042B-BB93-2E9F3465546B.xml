@@ -1,0 +1,161 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="2D273588-B82B-042B-BB93-2E9F3465546B" name="RECETA">
+<createdBy>camil</createdBy>
+<createdTime>2025-09-21 22:24:42 UTC</createdTime>
+<ownerDesignName>actividadSemana6</ownerDesignName>
+<engineerTo>
+<item key="2AE5317C-7C45-A68B-0711-62DB5ED51ABD" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="cod_rec" id="842EC787-4721-5AAE-75A9-0576DE97FD6D">
+<createdBy>camil</createdBy>
+<createdTime>2025-09-21 22:24:54 UTC</createdTime>
+<ownerDesignName>actividadSemana6</ownerDesignName>
+<engineerTo>
+<item key="2AE5317C-7C45-A68B-0711-62DB5ED51ABD" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,7,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="fecha_emi" id="4317CC4D-0084-2D81-18E3-9B31BF7B9423">
+<createdBy>camil</createdBy>
+<createdTime>2025-09-21 22:25:30 UTC</createdTime>
+<ownerDesignName>actividadSemana6</ownerDesignName>
+<engineerTo>
+<item key="2AE5317C-7C45-A68B-0711-62DB5ED51ABD" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="durac_tratam" id="CC1EF5DC-AE3E-2070-E968-C49E92018534">
+<createdBy>camil</createdBy>
+<createdTime>2025-09-21 22:25:48 UTC</createdTime>
+<ownerDesignName>actividadSemana6</ownerDesignName>
+<engineerTo>
+<item key="2AE5317C-7C45-A68B-0711-62DB5ED51ABD" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20</dataTypeSize>
+<ownDataTypeParameters>20,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="obs" id="B3E4E667-FD22-0D24-A3FF-6542CC036401">
+<createdBy>camil</createdBy>
+<createdTime>2025-09-21 22:26:30 UTC</createdTime>
+<ownerDesignName>actividadSemana6</ownerDesignName>
+<engineerTo>
+<item key="2AE5317C-7C45-A68B-0711-62DB5ED51ABD" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>500</dataTypeSize>
+<ownDataTypeParameters>500,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id_med" id="7C90F1E8-642F-35A2-48F8-D7CC8FBF148C">
+<createdBy>camil</createdBy>
+<createdTime>2025-09-22 01:56:53 UTC</createdTime>
+<generatorID>A4E6FD10-B56F-7EAE-F9C5-ABAB7F0B75DD</generatorID>
+<ownerDesignName>actividadSemana6</ownerDesignName>
+<engineerTo>
+<item key="2AE5317C-7C45-A68B-0711-62DB5ED51ABD" value="true"/>
+</engineerTo>
+<referedAttribute>73996B37-832D-1541-4B03-2814C93245F5</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>15</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id_tipo_rec" id="68414449-6DEE-2584-692E-9C0674608B54">
+<createdBy>camil</createdBy>
+<createdTime>2025-09-22 02:04:19 UTC</createdTime>
+<generatorID>58904E6C-E780-D96D-5B5D-20FA494FC9FD</generatorID>
+<ownerDesignName>actividadSemana6</ownerDesignName>
+<engineerTo>
+<item key="2AE5317C-7C45-A68B-0711-62DB5ED51ABD" value="true"/>
+</engineerTo>
+<referedAttribute>FC98D81E-0D55-4968-F0F1-2C6A6A97E0DC</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>15</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id_digi" id="6895A2DF-617D-4112-139D-094D44316195">
+<createdBy>camil</createdBy>
+<createdTime>2025-09-22 02:32:57 UTC</createdTime>
+<generatorID>2FB19412-35FA-8CBD-7E44-F2666DF91416</generatorID>
+<ownerDesignName>actividadSemana6</ownerDesignName>
+<engineerTo>
+<item key="2AE5317C-7C45-A68B-0711-62DB5ED51ABD" value="true"/>
+</engineerTo>
+<referedAttribute>17BD09ED-3C23-179C-6822-76C4A0014DA2</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>15</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="cod_diag" id="C16A4B16-07D9-7537-5ECF-CA13B7CA28B5">
+<createdBy>camil</createdBy>
+<createdTime>2025-09-22 02:38:38 UTC</createdTime>
+<generatorID>1FF18A96-2039-B17A-8778-F26175892640</generatorID>
+<ownerDesignName>actividadSemana6</ownerDesignName>
+<engineerTo>
+<item key="2AE5317C-7C45-A68B-0711-62DB5ED51ABD" value="true"/>
+</engineerTo>
+<referedAttribute>3E37DA44-E0EE-4259-7CEF-033E2F5AB82D</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>3</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id_pac" id="5B624C1E-65F1-5A34-0DFB-083825B3AFE2">
+<createdBy>camil</createdBy>
+<createdTime>2025-09-22 02:52:26 UTC</createdTime>
+<generatorID>725961D4-ABE4-F768-889E-E44B85889C7E</generatorID>
+<ownerDesignName>actividadSemana6</ownerDesignName>
+<engineerTo>
+<item key="2AE5317C-7C45-A68B-0711-62DB5ED51ABD" value="true"/>
+</engineerTo>
+<referedAttribute>4F6DAEA8-1E3A-8B53-DE44-0835AB15104C</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>15</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="402232BA-C36D-A431-550E-542BCE059481" name="RECETA PK">
+<createdBy>camil</createdBy>
+<createdTime>2025-09-21 22:25:29 UTC</createdTime>
+<ownerDesignName>actividadSemana6</ownerDesignName>
+<engineerTo>
+<item key="2AE5317C-7C45-A68B-0711-62DB5ED51ABD" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>842EC787-4721-5AAE-75A9-0576DE97FD6D</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

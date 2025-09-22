@@ -1,0 +1,21 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="receta-detalle" directorySegmentName="seg_0" id="DC3910B1-0026-0ED5-8C65-F0F2B4A7B7ED">
+<createdBy>camil</createdBy>
+<createdTime>2025-09-22 02:39:07 UTC</createdTime>
+<ownerDesignName>actividadSemana6</ownerDesignName>
+<engineerTo>
+<item key="2AE5317C-7C45-A68B-0711-62DB5ED51ABD" value="true"/>
+</engineerTo>
+<sourcePk>402232BA-C36D-A431-550E-542BCE059481</sourcePk>
+<identifying>false</identifying>
+<nameOnSource>tiene</nameOnSource>
+<nameOnTarget>pertenece</nameOnTarget>
+<optionalSource>false</optionalSource>
+<optionalTarget>true</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>2D273588-B82B-042B-BB93-2E9F3465546B</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>CAF81278-646A-638F-10A6-6B12C781868C</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

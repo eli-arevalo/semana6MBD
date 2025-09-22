@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="097381C3-8765-7EC0-46D5-89162D5842F3" containerWithKeyObject="B3F198E6-000F-2A7C-210B-32906A581994" localFKIndex="53761B64-2E94-7672-0853-3D0C8E9E1BD0" name="MEDIC_TIPO_MEDIC_FK">
+<createdBy>camil</createdBy>
+<createdTime>2025-09-22 16:09:14 UTC</createdTime>
+<generatorID>09055D80-A52C-4426-62BA-6384258598A3</generatorID>
+<ownerDesignName>actividadSemana6</ownerDesignName>
+<referredTableLongName>TIPO_MEDICAMENTO</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>EBCB412B-74C5-ED89-5D47-79CBF4F6E2CF</referredTableID>
+<keyObject>F72F07E3-D953-C17D-C0E8-7528A78FDE9C</keyObject>
+<referredKeyID>F72F07E3-D953-C17D-C0E8-7528A78FDE9C</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>id_tipo_medi</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

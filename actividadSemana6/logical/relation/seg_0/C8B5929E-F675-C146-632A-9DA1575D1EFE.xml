@@ -1,0 +1,21 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="banco-metodos_pago" directorySegmentName="seg_0" id="C8B5929E-F675-C146-632A-9DA1575D1EFE">
+<createdBy>camil</createdBy>
+<createdTime>2025-09-22 02:10:01 UTC</createdTime>
+<ownerDesignName>actividadSemana6</ownerDesignName>
+<engineerTo>
+<item key="2AE5317C-7C45-A68B-0711-62DB5ED51ABD" value="true"/>
+</engineerTo>
+<sourcePk>CF5E3167-68B6-6F2E-9763-6864D95646BD</sourcePk>
+<identifying>false</identifying>
+<nameOnSource>posee</nameOnSource>
+<nameOnTarget>existe</nameOnTarget>
+<optionalSource>false</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>2D1EAB60-C89B-67F2-901C-EAC599B38BF4</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>57DED386-0683-27AE-8B28-143CC0E506C9</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

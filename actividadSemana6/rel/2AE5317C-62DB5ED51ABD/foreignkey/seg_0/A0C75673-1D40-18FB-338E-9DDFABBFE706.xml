@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="A0C75673-1D40-18FB-338E-9DDFABBFE706" containerWithKeyObject="26E3CECC-73A9-2EE5-99DF-73C2A230C99B" localFKIndex="DF30EB3E-BCFD-8960-79A0-6444AF8C735B" name="PAGO_RECETA_FK">
+<createdBy>camil</createdBy>
+<createdTime>2025-09-22 16:09:14 UTC</createdTime>
+<generatorID>A0A3C1DD-42BA-D7E2-CFE0-8B9DCA81E444</generatorID>
+<ownerDesignName>actividadSemana6</ownerDesignName>
+<referredTableLongName>RECETA</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>CCBB9F89-9DBD-9F7D-3759-A7EC52080646</referredTableID>
+<keyObject>AF039844-C244-2E20-A38C-1DE76862BAEE</keyObject>
+<referredKeyID>AF039844-C244-2E20-A38C-1DE76862BAEE</referredKeyID>
+<mandatory>false</mandatory>
+<refColNames>cod_rec</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

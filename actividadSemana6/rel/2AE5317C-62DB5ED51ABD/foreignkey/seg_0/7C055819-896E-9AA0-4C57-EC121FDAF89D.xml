@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="7C055819-896E-9AA0-4C57-EC121FDAF89D" containerWithKeyObject="CCBB9F89-9DBD-9F7D-3759-A7EC52080646" localFKIndex="601A913D-7263-058A-4A45-22D8C3DCAAB5" name="RECETA_DIGI_FK">
+<createdBy>camil</createdBy>
+<createdTime>2025-09-22 16:09:14 UTC</createdTime>
+<generatorID>2FB19412-35FA-8CBD-7E44-F2666DF91416</generatorID>
+<ownerDesignName>actividadSemana6</ownerDesignName>
+<referredTableLongName>DIGITADOR</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>CD8ACFDF-B81B-8242-5F54-6F7D45D5632F</referredTableID>
+<keyObject>4DDB561F-1D6D-7337-332D-A4889EED0B7A</keyObject>
+<referredKeyID>4DDB561F-1D6D-7337-332D-A4889EED0B7A</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>id_digi</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>
